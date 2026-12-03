@@ -1,0 +1,5 @@
+{
+  "name": "tunexpress-api", "version": "1.0.0", "private": true, "type": "module",
+  "scripts": {"dev": "node --watch src/index.js", "start": "node src/index.js", "test": "node --test test/unit.test.js", "test:integration": "node --test test/integration.test.js", "indexes": "node scripts/indexes.js", "verify": "node scripts/verify.js"},
+  "dependencies": {"express": "^5.1.0", "mongodb": "^6.21.0", "dotenv": "^17.2.3", "helmet": "^8.1.0"}
+}
